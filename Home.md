@@ -1,5 +1,4 @@
 # Projet programmation - Culture Générale
-Auteurs : Cécile Bonnet - Clémentine Sacré
 
 ## Etapes :
 
