@@ -17,8 +17,11 @@
     a. Utilisation de la librairie tkinter
 
 ### 5. Itération 3 du MVP
-    a. Peaufinement du code, respect des bonnes pratiques de programmation
+    a. Peaufinement du code, respect des bonnes pratiques de programmation (Cécile s'occupe de la classe Bibliothèque et Utilisateur, et Clémentine s'occupe de la classe Thèmet, Question et Reponse)
     b. Création de fonctions permettant de simplifier le code
 
 ### 6. Ajout d'une classe de test unitaires
     a. Créer des fonctions qui testent les fonctions qui le permettent
+
+### 7. Automatisation des tests
+    b. Automatiser les tests via GitHub
